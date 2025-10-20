@@ -242,7 +242,11 @@ main h2 {
   padding: 1.75rem;
   box-shadow: 0 12px 28px rgba(31, 76, 55, 0.12);
   display: grid;
+<<<<<<< HEAD
   gap: 1rem;
+=======
+  gap: 1.25rem;
+>>>>>>> a5c4539 (feat: add small biz project card)
 }
 
 .project-card h3 {
@@ -255,6 +259,25 @@ main h2 {
   margin: 0;
 }
 
+<<<<<<< HEAD
+=======
+.project-card__media {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(31, 76, 55, 0.08);
+}
+
+.project-card__media img {
+  width: 100%;
+  display: block;
+}
+
+.project-card__body {
+  display: grid;
+  gap: 1rem;
+}
+
+>>>>>>> a5c4539 (feat: add small biz project card)
 .project-tags {
   display: flex;
   flex-wrap: wrap;
@@ -278,6 +301,45 @@ main h2 {
   color: #2f9e6b;
 }
 
+<<<<<<< HEAD
+=======
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid #d7e4dc;
+  text-decoration: none;
+  font-weight: 600;
+  color: #2b4d3a;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-link:hover {
+  transform: translateY(-1px);
+  border-color: #2f8058;
+  box-shadow: 0 10px 20px rgba(31, 76, 55, 0.12);
+}
+
+.project-link.primary {
+  background: linear-gradient(135deg, #3cb488, #2f8f6b);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 14px 32px rgba(60, 180, 136, 0.25);
+}
+
+.project-link.primary:hover {
+  box-shadow: 0 18px 36px rgba(60, 180, 136, 0.3);
+}
+
+>>>>>>> a5c4539 (feat: add small biz project card)
 @media (min-width: 768px) {
   .projects-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
